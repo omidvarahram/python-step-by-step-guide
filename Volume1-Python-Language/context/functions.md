@@ -81,7 +81,7 @@ greet("Alice")  # Output: Hello, Alice!
 
 ---
 
-## **1.3.4 `*args` and `**kwargs`
+## **1.3.4 `*args` and `**kwargs`**
 
 ### **`*args`**
 `*args` allows a function to accept any number of positional arguments.
@@ -198,7 +198,5 @@ def sum_numbers(*numbers):
 print(sum_numbers(10, 20, 30, 40))  # Output: 100
 ```
 ---
-
-Let me know when you're ready for the next section or need further elaboration! 😊
 
 ← [back to index page](../index.md)
